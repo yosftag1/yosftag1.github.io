@@ -2,6 +2,7 @@
 title: "Medical Imaging AI at Contrast AI"
 excerpt: "State-of-the-art computer vision models for medical imaging applications with focus on generative models"
 collection: portfolio
+order: 3
 header:
   teaser: "projects/medical-imaging/contrast-ai.jpg"
 ---

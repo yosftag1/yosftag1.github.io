@@ -2,6 +2,7 @@
 title: "Arabic LLM Evaluation Framework"
 excerpt: "A comprehensive rubric-based evaluation framework for assessing Arabic Large Language Models in educational conversational applications"
 collection: portfolio
+order: 6
 header:
   teaser: "projects/llm-evaluation/radar-models-full.png"
 
@@ -24,7 +25,7 @@ This project develops a **systematic evaluation framework** for Arabic Large Lan
 
 ## The Challenge
 
-Existing LLM benchmarks focus primarily on English and use quantitative metrics that miss nuanced aspects of educational value. LLMs in genreal and specially Arabic LLMs need evaluation that captures the core purpose of the LLMs use cause in this case educational conversational applications:
+Existing LLM benchmarks focus primarily on English and use quantitative metrics that miss nuanced aspects of educational value. LLMs in general and especially Arabic LLMs need evaluation that captures the core purpose of the LLM use case, in this case educational conversational applications:
 - Pedagogical effectiveness
 - Cultural and age appropriateness
 - Conversational quality in educational contexts

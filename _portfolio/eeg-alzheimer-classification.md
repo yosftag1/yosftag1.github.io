@@ -1,7 +1,8 @@
 ---
 title: "EEG-Based Alzheimer's Disease Classification"
-excerpt: "A novel graph-based transformer framework achieving 99.1% accuracy for Alzheimer's Disease classification — 7-18 percentage points above state-of-the-art"
+excerpt: "A novel graph-based transformer framework achieving 99.1% accuracy for Alzheimer's Disease classification, 7-18 percentage points above state-of-the-art"
 collection: portfolio
+order: 4
 header:
   teaser: "projects/alzheimer/model-architecture.png"
 gallery:
@@ -34,7 +35,7 @@ This project presents a **novel graph-based transformer architecture** for the c
 | **Classification Accuracy** | 99.1% |
 | **Improvement over SOTA** | 7-18 percentage points |
 | **Classes** | Healthy, Alzheimer's, Frontotemporal Dementia |
-| **Status** | Under review at Journal of Neural Engineering |
+| **Status** | Published in *Biomedical Physics & Engineering Express* (2026) |
 
 ## Model Architecture
 
@@ -53,7 +54,7 @@ Our approach leverages power spectral density (PSD) features across EEG frequenc
 
 {% include gallery caption="Left: Power spectral density (PSD) heatmap across brain regions. Right: Spectral analysis showing differences between healthy controls, Alzheimer's, and FTD patients." %}
 
-The analysis highlights distinct biomarkers distinguishing the three groups. The spatial heatmaps reveal localized changes in brain activity intensity, while the spectral plots demonstrate clear separation in power distribution frequencies—specifically showing how Alzheimer's pathology alters lower-frequency band power compared to healthy controls.
+The analysis highlights distinct biomarkers distinguishing the three groups. The spatial heatmaps reveal localized changes in brain activity intensity, while the spectral plots demonstrate clear separation in power distribution frequencies, specifically showing how Alzheimer's pathology alters lower-frequency band power compared to healthy controls.
 
 ## Technical Implementation
 
@@ -73,8 +74,9 @@ This work demonstrates the potential of **graph-based deep learning** for biomed
 
 ## Publication Status
 
-**Under Review** at IOP Journal of Neural Engineering  
-*First author* — responsible for design, analysis, and drafting
+**Published** in *Biomedical Physics & Engineering Express*, Vol. 12, No. 2 (IOP Publishing, February 2026)  
+Ahmed S. Eltrass, **Youssef Tageldin**, and Hania H. Farag. [DOI: 10.1088/2057-1976/ae451c](https://doi.org/10.1088/2057-1976/ae451c)  
+*Role: Led architecture design, EEG preprocessing/classification pipeline implementation, analysis, and manuscript drafting.*
 
 ## Code Repository
 

@@ -95,7 +95,8 @@
 
   img {
     max-width: 175px;
-    border-radius: 50%;
+    border-radius: 8px;
+    display: block;
 
     @include breakpoint($large) {
       padding: 5px;

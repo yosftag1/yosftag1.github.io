@@ -1,0 +1,358 @@
+/* Minimalist Black & White (Vercel/Linear style) - Dashboard Layout */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body.layout--professional {
+  max-width: 100% !important;
+  width: 100% !important;
+  overflow-x: hidden;
+}
+
+body.layout--professional > *,
+body.layout--professional .initial-content {
+  max-width: 100% !important;
+}
+
+.professional-layout-wrapper {
+  font-family: 'Inter', sans-serif !important;
+  max-width: 1600px !important;
+  width: 95% !important;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  color: #111;
+  background-color: #fff;
+}
+
+body[data-theme="dark"] .professional-layout-wrapper {
+  background-color: #000;
+  color: #ededed;
+}
+
+/* Force override Jekyll's inner wrap constraints to use full 1500px */
+.professional-layout .page__inner-wrap,
+.professional-layout .page__content {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+}
+
+/* Base Layout Grid */
+.professional-dashboard {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .professional-dashboard {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+/* Left Sidebar */
+.dashboard-sidebar {
+  position: sticky;
+  top: 4rem;
+  padding-right: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-sidebar {
+    position: relative;
+    top: 0;
+    text-align: center;
+    padding-right: 0;
+  }
+}
+
+.professional-profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #eaeaea;
+  margin-bottom: 2rem;
+}
+body[data-theme="dark"] .professional-profile-pic { border-color: #333; }
+
+.dashboard-sidebar h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  margin: 0 0 0.5rem 0;
+  color: #000;
+  line-height: 1.1;
+}
+body[data-theme="dark"] .dashboard-sidebar h1 { color: #fff; }
+
+.dashboard-sidebar h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #555;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: -0.02em;
+}
+body[data-theme="dark"] .dashboard-sidebar h2 { color: #aaa; }
+
+.dashboard-sidebar p {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+body[data-theme="dark"] .dashboard-sidebar p { color: #888; }
+
+.professional-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2.5rem;
+}
+.professional-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+.professional-socials a i {
+  font-size: 1.25rem;
+  width: 24px;
+  text-align: center;
+  color: #777;
+}
+.professional-socials a:hover { color: #000; }
+.professional-socials a:hover i { color: #000; }
+
+body[data-theme="dark"] .professional-socials a { color: #999; }
+body[data-theme="dark"] .professional-socials a i { color: #666; }
+body[data-theme="dark"] .professional-socials a:hover { color: #fff; }
+body[data-theme="dark"] .professional-socials a:hover i { color: #fff; }
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 1024px) {
+  .hero-actions { justify-content: center; }
+}
+
+.professional-btn, .professional-btn-outline {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  font-weight: 500;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  text-align: center;
+  flex: 1;
+}
+
+.professional-btn {
+  background: #000;
+  color: #fff !important;
+}
+.professional-btn:hover { background: #333; }
+body[data-theme="dark"] .professional-btn { background: #fff; color: #000 !important; }
+body[data-theme="dark"] .professional-btn:hover { background: #ccc; }
+
+.professional-btn-outline {
+  background: transparent;
+  color: #000 !important;
+  border: 1px solid #000;
+}
+.professional-btn-outline:hover { background: #f5f5f5; }
+body[data-theme="dark"] .professional-btn-outline { color: #fff !important; border-color: #fff; }
+body[data-theme="dark"] .professional-btn-outline:hover { background: #222; margin-top:0; }
+
+.sidebar-section {
+  border-top: 1px solid #eaeaea;
+  padding-top: 2rem;
+}
+body[data-theme="dark"] .sidebar-section { border-color: #333; }
+
+.sidebar-section h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #000;
+}
+body[data-theme="dark"] .sidebar-section h3 { color: #fff; }
+
+
+/* Right Main Area */
+.dashboard-main {
+  width: 100%;
+}
+
+.dashboard-top-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.professional-section-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 0 0 2rem 0;
+  color: #000;
+  border-bottom: 1px solid #eaeaea;
+  padding-bottom: 0.8rem;
+}
+body[data-theme="dark"] .professional-section-title { color: #fff; border-color: #333; }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.publications-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1200px) {
+  .publications-grid { grid-template-columns: 1fr 1fr; }
+  .publications-grid .project-card:first-child { grid-column: span 2; }
+}
+
+/* Cards */
+.project-card {
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 1.8rem;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+body[data-theme="dark"] .project-card { background: #000; border-color: #333; }
+
+.project-card:hover {
+  border-color: #000;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+body[data-theme="dark"] .project-card:hover { border-color: #fff; box-shadow: 0 4px 16px rgba(255,255,255,0.06); }
+
+.project-thumbnail-wrapper {
+  margin: -1.8rem -1.8rem 1.8rem -1.8rem;
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+  border-bottom: 1px solid #eaeaea;
+}
+body[data-theme="dark"] .project-thumbnail-wrapper { border-color: #333; }
+
+.project-thumbnail {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.project-card:hover .project-thumbnail { transform: scale(1.02); }
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.6rem;
+  background: #f5f5f5;
+  color: #666;
+  border-radius: 6px;
+  font-weight: 600;
+}
+body[data-theme="dark"] .tag { background: #111; color: #888; }
+
+.project-card h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  color: #000;
+  letter-spacing: -0.02em;
+}
+body[data-theme="dark"] .project-card h3 { color: #fff; }
+
+.project-card p {
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+body[data-theme="dark"] .project-card p { color: #999; }
+
+.project-tech {
+  margin: 1.5rem 0 1rem 0;
+  padding-top: 1rem;
+  border-top: 1px dashed #eaeaea;
+  font-size: 0.95rem;
+  color: #555;
+}
+body[data-theme="dark"] .project-tech { border-color: #333; color: #aaa; }
+
+.project-links {
+  margin-top: auto; 
+  padding-top: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.project-link {
+  color: #000;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+}
+.project-link:hover { color: #666; border-color: #666; }
+body[data-theme="dark"] .project-link { color: #fff; border-color: #fff; }
+body[data-theme="dark"] .project-link:hover { color: #aaa; border-color: #aaa; }
+
+/* Helpers */
+.clean-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+}
+body[data-theme="dark"] .clean-list { color: #999; }
+.clean-list li { margin-bottom: 0.8rem; }
+
+.muted-text {
+  color: #777;
+  font-size: 0.95rem;
+  display: block;
+}
+body[data-theme="dark"] .muted-text { color: #888; }
+
+/* Remove Jekyll Theme default constraints that hurt wide layouts */
+.layout--professional .initial-content,
+.layout--professional #main,
+.layout--professional .page__inner-wrap {
+  max-width: 1600px !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+}
+.layout--professional .page { width: 100% !important; padding: 0 !important; float: none !important; max-width: 100% !important; }

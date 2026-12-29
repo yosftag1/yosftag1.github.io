@@ -1,0 +1,22 @@
+# Edit this list to update "Currently Working On" on the homepage.
+# Add a new item by copying a block below (`title` is required; other fields are optional).
+#
+# - title: "Short project or topic"
+#   summary: "optional brief note"
+#   link: "/portfolio/..."     # optional site path or URL
+#   link_label: "details"      # optional link text (defaults to "details")
+
+- title: "Contrast-enhanced image synthesis at Contrast AI"
+  summary: "generating contrast-enhanced medical scans from non-contrast ones"
+  link: "/portfolio/medical-imaging-ai/"
+  link_label: "details"
+
+- title: "Automating Arabic LLM evaluations"
+  summary: "automating rubric-based evaluation of educational LLMs with Prof. Shaimaa Lazem at SRTA-City (paper under review at LRE)"
+  link: "/portfolio/llm-evaluation-framework/"
+  link_label: "details"
+
+- title: "Controllable Diffusion Image Restoration"
+  summary: "recently finished; adapting SD-Turbo and DINOv2 to create a grounded image to image restoration model"
+  link: "https://yosftag1.github.io/Controllable_Image_Restoration/"
+  link_label: "project page"

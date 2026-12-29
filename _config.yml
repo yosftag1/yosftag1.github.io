@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Youssef TagEldin"
 title_separator          : "-"
 name                     : &name "Youssef Tag Eldin"
-description              : &description "Machine Learning Engineer with experience in deep learning, classical ML, and applied AI"
+description              : &description "ML Engineer & Researcher focused on medical image translation, computer vision, and trustworthy AI."
 url                      : https://yosftag1.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yosftag1/yosftag1.github.io"
@@ -25,9 +25,9 @@ author:
   avatar           : "profile.jpg"
   name             : "Youssef Tag Eldin"
   pronouns         : # example: "she/her"  
-  bio              : "Machine Learning Engineer with experience in deep learning, classical ML, and applied AI"
+  bio              : "ML Engineer & Researcher focused on medical image translation, computer vision, and trustworthy AI."
   location         : # Location removed
-  employer         : "University of Alexandria"
+  employer         : "Contrast AI"
   uri              : # URL
   email            : "yosftag2000@gmail.com" 
 
@@ -48,6 +48,7 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "yosftag1"
+  huggingface      : "yosftag"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 

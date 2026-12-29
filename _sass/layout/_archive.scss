@@ -116,6 +116,12 @@
 .grid__item {
   margin-bottom: 2em;
 
+  .archive__item-teaser img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+  }
+
   .page__meta {
     margin: 0 0 4px;
   }

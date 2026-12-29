@@ -2,6 +2,7 @@
 title: "Explainable AI for NLP Dataset Debugging"
 excerpt: "X-Deep: A Human-in-the-Loop framework using LIME and SHAP for systematic error analysis in NLP datasets - Published in Nature Scientific Reports"
 collection: portfolio
+order: 5
 header:
   teaser: "projects/xai-framework/framework-diagram.png"
 ---
